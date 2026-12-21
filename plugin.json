@@ -1,0 +1,15 @@
+{
+  "name": "gainshore",
+  "displayName": "Gainshore",
+  "version": "1.0.0",
+  "description": "Equity research and financial analysis powered by Gainshore: query Signal Board rankings, peer benchmarks, company scores, valuation scenarios, financial statements, and trigger live multi-ticker analyses.",
+  "author": "Gainshore",
+  "homepage": "https://app.gainshore.com",
+  "repository": "https://github.com/SemionSheludko/gainshore-plugin",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my Gainshore research sets and summarize the latest Signal Board",
+    "Compare AAPL, MSFT, and NVDA on Gainshore grades, valuation scenarios, and profitability",
+    "Run a new Gainshore analysis for GOOGL, META, and AMZN and highlight the top-ranked pick"
+  ]
+}

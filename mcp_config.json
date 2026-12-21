@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "gainshore": {
+      "url": "https://gainshorerankcalc.azurewebsites.net/api/mcp"
+    }
+  }
+}
