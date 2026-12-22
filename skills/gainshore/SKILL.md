@@ -51,10 +51,12 @@ When the user wants to analyze new tickers or refresh data:
 3. Call `run_analysis(tickers, year)` (`year`: `"latest"`, `"latest-1"`, or
    `"latest-2"`). This queues a background worker that syncs up to 14 FMP
    endpoints + FX rates per ticker and executes `sp_CalculateRankMetrics`.
-   Note the returned `tickers_csv` and `start_time`.
-4. Poll `check_analysis_status(tickers_csv, start_time)` until `status` is
-   `"completed"` (typically 20–120 seconds depending on ticker count and whether
-   data is already fresh).
+   Note the returned `job_id`.
+4. Poll `check_analysis_status(job_id)` until `status` is `"completed"` or
+   `"failed"` (typically 20–120 seconds, but large sets of new tickers can take
+   much longer; use `tickers_synced` to report progress). If it failed, tell the
+   user the `error` and stop polling. If there is a `data_warning`, tell the user
+   which downloads failed, because results may use old or missing data.
 5. Once completed, use the returned `ticker_set_id` to fetch `get_signal_board`
    and summarize the results. The new set is automatically saved to the user's
    account on `https://app.gainshore.com`.
