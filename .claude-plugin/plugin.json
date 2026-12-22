@@ -1,5 +1,5 @@
 {
   "name": "gainshore",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Gainshore equity research MCP server (Microsoft Entra ID OAuth)."
 }

@@ -1,7 +1,7 @@
 {
   "name": "gainshore",
   "displayName": "Gainshore",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Equity research and financial analysis powered by Gainshore: query Signal Board rankings, peer benchmarks, company scores, valuation scenarios, financial statements, and trigger live multi-ticker analyses.",
   "author": "Gainshore",
   "homepage": "https://app.gainshore.com",
