@@ -1,0 +1,14 @@
+{
+  "name": "gainshore",
+  "description": "Gainshore equity research for Claude.",
+  "owner": {
+    "name": "Gainshore"
+  },
+  "plugins": [
+    {
+      "name": "gainshore",
+      "source": "./",
+      "description": "Equity research with Gainshore: rankings, scores, valuation scenarios, financial statements and live analyses."
+    }
+  ]
+}

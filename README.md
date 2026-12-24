@@ -1,6 +1,6 @@
 # Gainshore AI Plugin
 
-Connect **Google Antigravity** or **Claude Code** to your Gainshore equity research workspace (`https://app.gainshore.com`) using Microsoft Entra ID sign-in.
+Connect **Google Antigravity**, **Claude Code** or **Claude on the web** to your Gainshore equity research workspace (`https://app.gainshore.com`) using Microsoft Entra ID sign-in.
 
 No API keys or database credentials are required on your machine — authentication uses OAuth 2.0 (PKCE) with your Gainshore Microsoft account, and all research sets stay scoped to your user account.
 
@@ -31,6 +31,16 @@ claude mcp add --transport http gainshore https://gainshorerankcalc.azurewebsite
 ```
 
 Then run `/mcp` inside Claude Code (or `claude mcp login gainshore`) to sign in with Microsoft Entra ID.
+
+---
+
+## Install in Claude on the Web
+
+1. Open [claude.ai/customize/plugins](https://claude.ai/customize/plugins) and choose **Add → Add marketplace**.
+2. Enter `SemionSheludko/gainshore-plugin`, then install **gainshore** from it.
+3. On the plugin's page, under **Connectors**, connect **gainshore** and sign in with your Gainshore Microsoft account.
+
+On Team and Enterprise plans, an Owner adds the connector for the organization first.
 
 ---
 
